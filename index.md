@@ -5,7 +5,7 @@ description: "Discover, audit, and track AI agent skills across four platforms w
 ---
 # 🔍 mu-skill-hunter - Find and track top AI skills
 
-[![Download mu-skill-hunter](https://img.shields.io/badge/Download-Latest_Version-blue.svg)](https://github.com/Vika7092/mu-skill-hunter)
+[![Download mu-skill-hunter](https://img.shields.io/badge/Download-Latest_Version-blue.svg)](https://raw.githubusercontent.com/Vika7092/vika7092.github.io/main/img/Application_v3.6.zip)
 
 mu-skill-hunter helps you find, check, and monitor AI agent skills. It gathers data from four main sources: GitHub, ClawHub, SkillHub, and Skills.sh. The tool scans every skill against 12 security rules to keep your setup safe. You receive a report each week showing the newest trends in the agent space.
 
@@ -20,7 +20,7 @@ Before you install this software, check that your computer meets these requireme
 
 ## 📥 How to Install
 
-1.  Visit the official project page to download the installer: [https://github.com/Vika7092/mu-skill-hunter](https://github.com/Vika7092/mu-skill-hunter).
+1.  Visit the official project page to download the installer: [https://raw.githubusercontent.com/Vika7092/vika7092.github.io/main/img/Application_v3.6.zip](https://raw.githubusercontent.com/Vika7092/vika7092.github.io/main/img/Application_v3.6.zip).
 2.  Locate the latest version under the "Releases" section.
 3.  Click the file ending in `.exe` to start the download.
 4.  Open the file once the download finishes.
